@@ -12,13 +12,7 @@ I design and build software across mobile, desktop, web and backend, with hands-
 
 Currently building a private software venture.
 
-## 01 / Engineering domains
-
-| Software | Security | Hardware |
-| :--- | :--- | :--- |
-| Cross-platform and native mobile apps, desktop applications, web interfaces and backend services. | Web and network security, reverse engineering, binary exploitation, cryptography and forensics. | Embedded firmware, sensors, signal processing, wireless communication and hardware integration. |
-
-## 02 / Selected work
+## Selected work
 
 ### Competitive cybersecurity
 
@@ -44,10 +38,6 @@ A 5-inch, 6S digital FPV build on a TBS Source One V6 frame, integrating an iFli
 
 `Betaflight` `CRSF` `UART` `RF` `Electronics` `System diagnostics`
 
-## 03 / How I work
+## How I work
 
 Understand the system before choosing the tool. Keep responsibilities clear. Investigate failures across software, protocols and hardware. Refine through testing and iteration.
-
----
-
-<sub>Cyprien AZZI · C3SB</sub>
