@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="36" viewBox="0 0 1200 36">
+<style>
+svg{--bg:#111a33;--ink:#f6f7ff;--muted:#b7c8e6;--grid:#56688e;--cyan:#54efd6;--violet:#a9a0ff;--coral:#ffb28e}
+@media (prefers-color-scheme:light){svg{--bg:#eef3ff;--ink:#182340;--muted:#3e5176;--grid:#9aabd0;--cyan:#007964;--violet:#5d48bc;--coral:#a34023}}
+@media (prefers-reduced-motion:reduce){.moving{display:none}}
+</style>
+<path d="M14 18H1186" stroke="var(--grid)" opacity=".7"/>
+<circle cx="15" cy="18" r="4" fill="var(--violet)"/><circle cx="1185" cy="18" r="4" fill="var(--coral)"/><defs><linearGradient id="divider">
+      <stop stop-color="var(--cyan)" stop-opacity="0"/><stop offset="1" stop-color="var(--cyan)"/>
+    </linearGradient></defs>
+    <g transform="translate(90 18)"><g class="moving" opacity="0">
+      <path d="M-112 0L0 0" fill="none" stroke="url(#divider)" stroke-width="3"/>
+      <circle r="12" fill="var(--cyan)" opacity=".18"/><circle r="4" fill="var(--cyan)"/>
+      <path d="M0 -9V9M-9 0H9" stroke="var(--cyan)" stroke-width="2"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;1100 0;1100 0" keyTimes="0;.56;1" begin="0s" dur="4.9s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.08;.42;.56;1" begin="0s" dur="4.9s" repeatCount="indefinite"/>
+    </g></g>
+</svg>

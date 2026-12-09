@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="208" height="142" viewBox="0 0 208 142">
+<title>Wi-Fi CSI radar</title>
+<style>
+svg{--bg:#111a33;--ink:#f6f7ff;--muted:#b7c8e6;--grid:#56688e;--cyan:#54efd6;--violet:#a9a0ff;--coral:#ffb28e}
+@media (prefers-color-scheme:light){svg{--bg:#eef3ff;--ink:#182340;--muted:#3e5176;--grid:#9aabd0;--cyan:#007964;--violet:#5d48bc;--coral:#a34023}}
+@media (prefers-reduced-motion:reduce){.moving{display:none}}
+</style>
+<rect x="1" y="1" width="206" height="140" rx="17" fill="var(--bg)" stroke="var(--grid)"/>
+<circle cx="104" cy="71" r="61" fill="var(--cyan)" opacity=".09"/>
+<g transform="translate(104 71)" fill="none" color="var(--cyan)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"><circle r="42"/><circle r="28"/><circle r="14"/><path d="M-45 0H45M0 -45V45" opacity=".45"/><path d="M0 0L31 -29" stroke-width="3" opacity=".34"/><path class="moving" d="M0 0L31 -29" stroke-width="4"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="4s" repeatCount="indefinite"/></path><circle cx="24" cy="-20" r="4" fill="currentColor"/></g>
+</svg>

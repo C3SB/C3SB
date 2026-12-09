@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="208" height="142" viewBox="0 0 208 142">
+<title>Competitive cybersecurity</title>
+<style>
+svg{--bg:#111a33;--ink:#f6f7ff;--muted:#b7c8e6;--grid:#56688e;--cyan:#54efd6;--violet:#a9a0ff;--coral:#ffb28e}
+@media (prefers-color-scheme:light){svg{--bg:#eef3ff;--ink:#182340;--muted:#3e5176;--grid:#9aabd0;--cyan:#007964;--violet:#5d48bc;--coral:#a34023}}
+@media (prefers-reduced-motion:reduce){.moving{display:none}}
+</style>
+<rect x="1" y="1" width="206" height="140" rx="17" fill="var(--bg)" stroke="var(--grid)"/>
+<circle cx="104" cy="71" r="61" fill="var(--coral)" opacity=".09"/>
+<g transform="translate(104 71)" fill="none" color="var(--coral)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"><path d="M0 -44L37 -30V0Q37 27 0 43Q-37 27 -37 0V-30Z"/><path d="M-19 1L-7 12 20 -13" stroke-width="4"/><circle class="moving" cx="31" cy="-30" r="6" fill="currentColor"><animate attributeName="opacity" values="1;.3;1" dur="3s" repeatCount="indefinite"/></circle></g>
+</svg>
