@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
+<title id="title">Cyprien AZZI — C3SB</title>
+<desc id="desc">Founder and Product Architect. Software engineering, cybersecurity and embedded systems. An original geometric network motif.</desc>
+<rect width="1200" height="380" rx="8" fill="#ffffff"/>
+<path d="M40 40H1160M40 340H1160" stroke="#d9e1ec"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="48" y="77" fill="#52627b" font-size="14" letter-spacing="3">C3SB / ENGINEERING &amp; PRODUCT</text>
+<text x="44" y="168" fill="#111c30" font-size="64" font-weight="700" letter-spacing="-2">CYPRIEN AZZI</text>
+<text x="48" y="212" fill="#365780" font-size="25">Founder &amp; Product Architect</text>
+<text x="48" y="266" fill="#52627b" font-size="18">Software engineering · Cybersecurity · Embedded systems</text>
+<text x="48" y="319" fill="#52627b" font-size="13" letter-spacing="2">FROM IDEAS TO WORKING SYSTEMS</text>
+</g>
+<g fill="none" stroke="#d9e1ec" stroke-width="1.5">
+<path d="M860 90H1090V280H860ZM885 65H1115V255H885Z"/>
+<path d="M860 90L885 65M1090 90L1115 65M1090 280L1115 255M860 280L885 255"/>
+<circle cx="988" cy="172" r="64"/><circle cx="988" cy="172" r="40"/>
+<path d="M924 172H1052M988 108V236M860 137H924M1052 207H1090"/>
+</g>
+<g stroke="#365780" stroke-width="2" fill="#ffffff"><path d="M924 172L960 144L1016 200L1052 172" fill="none"/>
+<circle cx="924" cy="172" r="4"/><circle cx="960" cy="144" r="4"/><circle cx="1016" cy="200" r="4"/><circle cx="1052" cy="172" r="4"/></g>
+</svg>
